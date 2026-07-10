@@ -1,7 +1,6 @@
 # /// script
 # requires-python = ">=3.13"
 # dependencies = [
-#     "connectorx==0.4.5",
 #     "geopandas==1.1.4",
 #     "marimo>=0.23.13",
 #     "openlayers==0.1.6",
