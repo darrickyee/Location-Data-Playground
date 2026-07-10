@@ -30,7 +30,7 @@ def _():
 
 @app.cell
 def _(pl):
-    master_locs = pl.read_database_uri("SELECT * FROM master_locs", "sqlite://./db/master_locs.db")
+    master_locs = pl.read_parquet("master_locs.parquet")
     return (master_locs,)
 
 
