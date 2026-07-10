@@ -30,7 +30,7 @@ def _():
 
 @app.cell
 def _(pl):
-    master_locs = pl.read_parquet("master_locs.parquet")
+    master_locs = pl.read_parquet("./master_locs.parquet")
     return (master_locs,)
 
 
