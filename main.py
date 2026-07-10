@@ -30,7 +30,7 @@ def _():
 
 @app.cell
 def _(pl):
-    master_locs = pl.read_parquet("./master_locs.parquet")
+    master_locs = pl.read_parquet("https://github.com/darrickyee/Location-Data-Playground/raw/refs/heads/main/master_locs.parquet")
     return (master_locs,)
 
 
